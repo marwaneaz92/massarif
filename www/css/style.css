@@ -1,0 +1,14 @@
+:root{--bg:#eef2f1;--card:#fff;--ink:#13292b;--mute:#5d7072;--brand:#0f5c5e;--g:#d5f2df;--y:#ffe98a;--r:#ffd6d1;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1a1c;--card:#172729;--ink:#e8f1ef;--mute:#9db2b2;--brand:#2b8a86;--g:#1d5236;--y:#665400;--r:#6e2a25}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header,main{max-width:760px;margin:auto;padding:12px 16px}header{display:flex;justify-content:space-between;align-items:center;gap:8px;padding-top:max(12px,env(safe-area-inset-top))}h1{font-size:1.4rem;margin:0}main{padding-bottom:150px}
+button,input,select{font:inherit;color:inherit;background:var(--card);border:1px solid #8886;border-radius:10px;padding:9px 12px;margin:3px;min-height:42px}
+button.main{background:var(--brand);color:#fff}label{display:block;margin:8px 0}label input,label select{display:block;width:100%;margin:2px 0}
+.hero{background:var(--brand);color:#fff;border-radius:22px;padding:22px}.hero b{display:block;font-size:clamp(2.2rem,11vw,3.6rem)}.hero .main{background:#fff;color:#0f5c5e;width:100%}.hero.red{background:#9d2f27}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0}.stat,li,.warn{background:var(--card);border-radius:12px;padding:10px 14px}.stat b{display:block;font-size:1.2rem}small{display:block;color:var(--mute)}.hero small{color:#fff}
+.green{background:var(--g)}.yellow{background:var(--y)}.red{background:var(--r)}.green small,.yellow small{color:var(--ink)}
+ul{list-style:none;padding:0}li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;margin:8px 0}li>span{width:100%}progress{display:block;width:100%;accent-color:var(--brand)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between}.scroll{overflow-x:auto}td,th{padding:6px 10px;text-align:end;white-space:nowrap}
+nav{position:fixed;bottom:0;inset-inline:0;display:flex;flex-wrap:wrap;justify-content:center;background:var(--card);padding:4px 4px max(4px,env(safe-area-inset-bottom))}nav button{border:0;font-size:.8rem;padding:6px 9px}nav .on{background:var(--brand);color:#fff}
+dialog{width:min(440px,94vw);border:0;border-radius:18px;background:var(--card);color:var(--ink)}
+@media print{nav,button,input{display:none}body{background:#fff;color:#000}}
